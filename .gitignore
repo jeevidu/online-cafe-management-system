@@ -1,0 +1,21 @@
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# Log files
+*.log
+
+# Environment files
+.env
+
+# Dependency folders (if used later)
+node_modules/
+vendor/
