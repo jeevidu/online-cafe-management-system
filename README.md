@@ -4,9 +4,10 @@ A web-based **Cafe Management System** developed using **PHP** and **MySQL** to 
 
 ---
 
-## Live Demo
+## 🌐 Live Demo
 
-🌐 Website: https://cafemgmtstm.infinityfreeapp.com/home.php
+🚀 Deployed Application:  
+(https://cafemgmtstm.infinityfreeapp.com/home.php)
 
 ---
 
