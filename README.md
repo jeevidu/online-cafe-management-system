@@ -4,6 +4,12 @@ A web-based **Cafe Management System** developed using **PHP** and **MySQL** to 
 
 ---
 
+## Live Demo
+
+🌐 Website: https://cafemgmtstm.infinityfreeapp.com/home.php
+
+---
+
 ## 📖 Project Overview
 
 The Online Cafe Management System is designed to automate the daily activities of a cafe. Customers can browse the menu, place orders, and manage their profiles, while employees handle order processing and administrators manage products, users, and overall system operations.
